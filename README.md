@@ -24,3 +24,4 @@ Files:
 Notes:
 - `enqueue` will throw `std::runtime_error` if called after the pool is stopped (during/after destruction).
 - Task exceptions propagate through the returned `std::future`.
+# ThreadPool
